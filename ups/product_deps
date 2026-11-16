@@ -250,14 +250,14 @@ fwdir	product_dir	scripts
 product		version		qual	flags		<table_format=2>
 genie_phyopt	v3_06_00	-
 genie_xsec	v3_06_00	-
-wcp             v00_18_01a       -
-larsoft		v10_32_00	-
-ubcrt		v10_32_00	-
-ubcv		v10_32_00	-
-ublite		v10_32_00	-
+wcp             v00_18_01b       -
+larsoft		v11_00_00	-
+ubcrt		v11_00_00	-
+ubcv		v11_00_00	-
+ublite		v11_00_00	-
 uboone_oslibs	v1_0_0		-
 uboonedata	v10_32_00	-
-ubutil		v10_28_00	-
+ubutil		v11_00_00	-
 lantern_container v2_me_06_03_prod -
 cetmodules	v3_24_01	-	only_for_build
 end_product_list
