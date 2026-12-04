@@ -28,6 +28,12 @@ if [ x$WCP_DIR = x ]; then
   exit
 fi
 
+# Exit if ups product ubdl isn't set up.
+
+if [ x$UBDL_BASEDIR = x ]; then
+  exit
+fi
+
 # LD_LIBRARY_PATH kluge
 
 export LD_LIBRARY_PATH=`dropit -p $LD_LIBRARY_PATH ublarcvapp`
